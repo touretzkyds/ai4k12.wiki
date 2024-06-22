@@ -37,6 +37,7 @@
 
 ## Demos
 * [[Demos: Convolutional Neural Nets]]
+* [Demo: ConvNetJS: Convolutional neural net demos](http://cs.stanford.edu/people/karpathy/convnetjs/) [direct link]
 * [[Demo: Erase Your Face]]
 * [Demo: FaceDemo: TinyYOLOV2 Face Detection](http://www.cs.cmu.edu/~dst/FaceDemo) [direct link]
 * [Demo: FaceMesh](https://storage.googleapis.com/tfjs-models/demos/facemesh/index.html) [direct link] Real-time face mesh from webcam
