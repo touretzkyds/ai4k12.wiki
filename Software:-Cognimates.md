@@ -3,7 +3,7 @@
 * Subject Area: General AI
 * Type: Web site with a variety of AI demo projects/activities powered by custom created Scratch extensions
 * Grade(s): 2-5 (recommended ages 7-12)
-* URL: [cognimates.me](https://cognimates.me)
+* URL: [https://hackidemia.github.io/cognimates-gui/](https://hackidemia.github.io/cognimates-gui/)
 * Creator: [Stefania Druga](https://www.media.mit.edu/people/sdruga/overview/), MIT Media Lab, advised by [Cynthia Breazeal](http://cynthiabreazeal.media.mit.edu/)
 * License: 
 
