@@ -8,6 +8,10 @@
 
 * **Classifier:** an algorithm that examines the features of an input pattern and assigns that input to a category (or "class"). Classifiers have many practical applications, such as spam filtering (using the classes "spam" and "not spam"), or sorting loan applications, where the classes might be "low", "medium", or "high" risk. Classifiers can be programmed by hand, but it is more common to train them using machine learning techniques and examples of each class.
 
+* **Foundation models:** AI models that are trained on massive datasets to learn a broadly useful set of features that allows them to be applied (with additional training) to many different specialized tasks.
+
+* **Generative AI:** technologies that can generate new text or images in response to a prompt. Generative AI systems are created using machine learning algorithms run on massive amounts of training data.
+
 * **Machine learning:** A subfield of Artificial Intelligence focusing on techniques that improve a computer's performance on tasks by analyzing _training data_. Three important types of machine learning are _supervised learning_, _unsupervised learning_, and _reinforcement learning_. Modern AI applications, such as speech recognition systems, are often constructed using machine learning techniques applied to huge training sets.
 
 * **Natural language:** the language people use to communicate with each other in everyday life. This is distinct from computer languages used for programming or for giving commands to a computer. Computer languages have a rigid vocabulary and syntax, while natural language is fluid and ambiguous, and includes phenomena such as imagery, humor, sarcasm, and alliteration. Natural language understanding is difficult for computers.
