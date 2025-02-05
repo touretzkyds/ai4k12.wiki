@@ -12,6 +12,8 @@
 
 * **Generative AI:** technologies that can generate new text or images in response to a prompt. Generative AI systems are created using machine learning algorithms run on massive amounts of training data.
 
+* **Large Language Model** A neural network trained on massive amounts of text that is capable of performing a variety of language tasks such as sentence completion, question answering, machine translation, and chatbot functions. Large language models are one of the technologies that make up generative AI.
+
 * **Machine learning:** A subfield of Artificial Intelligence focusing on techniques that improve a computer's performance on tasks by analyzing _training data_. Three important types of machine learning are _supervised learning_, _unsupervised learning_, and _reinforcement learning_. Modern AI applications, such as speech recognition systems, are often constructed using machine learning techniques applied to huge training sets.
 
 * **Natural language:** the language people use to communicate with each other in everyday life. This is distinct from computer languages used for programming or for giving commands to a computer. Computer languages have a rigid vocabulary and syntax, while natural language is fluid and ambiguous, and includes phenomena such as imagery, humor, sarcasm, and alliteration. Natural language understanding is difficult for computers.
